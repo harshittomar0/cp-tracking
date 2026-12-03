@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T02:44:55.965Z",
+ "updated": "2026-12-03T07:32:46.884Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-02T02:45:01.196Z",
+  "fetchedAt": "2026-12-03T07:32:51.892Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -845,7 +845,7 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-02T02:45:04.797Z",
+  "fetchedAt": "2026-12-03T07:32:55.873Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
@@ -1356,13 +1356,13 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-02T02:45:05.355Z",
+  "fetchedAt": "2026-12-03T07:32:56.086Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
   "stars": null,
-  "global": 1977,
-  "country": 1682,
+  "global": 1991,
+  "country": 1696,
   "contests": 18,
   "solved": 99,
   "history": [
