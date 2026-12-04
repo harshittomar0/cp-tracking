@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-03T07:32:46.884Z",
+ "updated": "2026-12-04T07:58:42.865Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-03T07:32:51.892Z",
+  "fetchedAt": "2026-12-04T07:58:48.179Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
   "rank": "pupil",
   "maxRank": "expert",
-  "solved": 550,
+  "solved": 553,
   "history": [
    [
     "2024-11-30",
@@ -223,6 +223,7 @@
    ]
   ],
   "daily": {
+   "2026-12-03": 3,
    "2026-11-10": 1,
    "2026-11-07": 1,
    "2026-11-04": 1,
@@ -333,15 +334,18 @@
    "2025-10-30": 3
   },
   "tags": {
+   "binary search": 86,
+   "greedy": 260,
+   "interactive": 20,
+   "brute force": 115,
+   "implementation": 128,
    "constructive algorithms": 127,
    "dp": 146,
-   "greedy": 259,
    "sortings": 71,
    "two pointers": 50,
    "bitmasks": 58,
    "graphs": 72,
    "math": 218,
-   "binary search": 85,
    "data structures": 87,
    "dsu": 24,
    "ternary search": 4,
@@ -349,9 +353,6 @@
    "trees": 48,
    "shortest paths": 17,
    "dfs and similar": 71,
-   "brute force": 114,
-   "interactive": 19,
-   "implementation": 127,
    "divide and conquer": 14,
    "games": 21,
    "*special": 2,
@@ -388,6 +389,35 @@
    "2400": 1
   },
   "recent": [
+   {
+    "name": "2280C Reverse and Double",
+    "url": "https://codeforces.com/contest/2280/problem/C",
+    "rating": null,
+    "tags": [
+     "binary search",
+     "greedy"
+    ],
+    "date": "2026-12-03"
+   },
+   {
+    "name": "2280B Secret String Patterns",
+    "url": "https://codeforces.com/contest/2280/problem/B",
+    "rating": null,
+    "tags": [
+     "interactive"
+    ],
+    "date": "2026-12-03"
+   },
+   {
+    "name": "2280A Are They the Same?",
+    "url": "https://codeforces.com/contest/2280/problem/A",
+    "rating": null,
+    "tags": [
+     "brute force",
+     "implementation"
+    ],
+    "date": "2026-12-03"
+   },
    {
     "name": "2267D Backrooms Hill",
     "url": "https://codeforces.com/contest/2267/problem/D",
@@ -810,42 +840,12 @@
      "data structures"
     ],
     "date": "2026-10-11"
-   },
-   {
-    "name": "2275B Did Not Go to Print",
-    "url": "https://codeforces.com/contest/2275/problem/B",
-    "rating": 800,
-    "tags": [
-     "data structures",
-     "implementation"
-    ],
-    "date": "2026-10-11"
-   },
-   {
-    "name": "2275A In Search of Convenience",
-    "url": "https://codeforces.com/contest/2275/problem/A",
-    "rating": 800,
-    "tags": [
-     "geometry",
-     "implementation"
-    ],
-    "date": "2026-10-11"
-   },
-   {
-    "name": "173B Chamber of Secrets",
-    "url": "https://codeforces.com/contest/173/problem/B",
-    "rating": 1800,
-    "tags": [
-     "dfs and similar",
-     "shortest paths"
-    ],
-    "date": "2026-10-10"
    }
   ]
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-03T07:32:55.873Z",
+  "fetchedAt": "2026-12-04T07:58:52.211Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
@@ -1356,7 +1356,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-03T07:32:56.086Z",
+  "fetchedAt": "2026-12-04T07:58:52.622Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
