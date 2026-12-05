@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T07:54:22.913Z",
+ "updated": "2026-12-05T20:34:35.628Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-05T07:54:28.216Z",
+  "fetchedAt": "2026-12-05T20:34:40.694Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -329,8 +329,7 @@
    "2025-11-07": 2,
    "2025-11-06": 1,
    "2025-11-03": 2,
-   "2025-11-01": 2,
-   "2025-10-31": 3
+   "2025-11-01": 2
   },
   "tags": {
    "binary search": 86,
@@ -371,11 +370,11 @@
   "ratings": {
    "800": 79,
    "900": 16,
-   "1000": 18,
+   "1000": 20,
    "1100": 22,
    "1200": 24,
    "1300": 25,
-   "1400": 31,
+   "1400": 32,
    "1500": 28,
    "1600": 46,
    "1700": 76,
@@ -391,7 +390,7 @@
    {
     "name": "2280C Reverse and Double",
     "url": "https://codeforces.com/contest/2280/problem/C",
-    "rating": null,
+    "rating": 1400,
     "tags": [
      "binary search",
      "greedy"
@@ -401,7 +400,7 @@
    {
     "name": "2280B Secret String Patterns",
     "url": "https://codeforces.com/contest/2280/problem/B",
-    "rating": null,
+    "rating": 1000,
     "tags": [
      "interactive"
     ],
@@ -410,7 +409,7 @@
    {
     "name": "2280A Are They the Same?",
     "url": "https://codeforces.com/contest/2280/problem/A",
-    "rating": null,
+    "rating": 1000,
     "tags": [
      "brute force",
      "implementation"
@@ -844,11 +843,11 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-05T07:54:31.840Z",
+  "fetchedAt": "2026-12-05T20:34:44.643Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
-  "rank": 25741,
+  "rank": 25814,
   "solved": 128,
   "history": [
    [
@@ -1355,7 +1354,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-05T07:54:32.072Z",
+  "fetchedAt": "2026-12-05T20:34:44.777Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
