@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T20:36:30.979Z",
+ "updated": "2026-12-07T08:21:38.607Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-06T20:36:36.052Z",
+  "fetchedAt": "2026-12-07T08:21:43.560Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -842,7 +842,7 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-06T20:36:39.983Z",
+  "fetchedAt": "2026-12-07T08:21:48.615Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
@@ -1353,7 +1353,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-06T20:36:40.155Z",
+  "fetchedAt": "2026-12-07T08:21:48.785Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
