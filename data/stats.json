@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T02:07:50.745Z",
+ "updated": "2026-12-08T18:36:41.005Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-08T02:07:55.887Z",
+  "fetchedAt": "2026-12-08T18:36:45.941Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -327,8 +327,7 @@
    "2025-11-11": 3,
    "2025-11-09": 1,
    "2025-11-07": 2,
-   "2025-11-06": 1,
-   "2025-11-03": 2
+   "2025-11-06": 1
   },
   "tags": {
    "binary search": 86,
@@ -842,11 +841,11 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-08T02:07:59.980Z",
+  "fetchedAt": "2026-12-08T18:36:49.866Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
-  "rank": 25814,
+  "rank": 25696,
   "solved": 128,
   "history": [
    [
@@ -1353,13 +1352,13 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-08T02:08:02.197Z",
+  "fetchedAt": "2026-12-08T18:36:49.957Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
   "stars": null,
-  "global": 1991,
-  "country": 1696,
+  "global": 1886,
+  "country": 1596,
   "contests": 18,
   "solved": 99,
   "history": [
