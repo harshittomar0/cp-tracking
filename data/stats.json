@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11T15:14:35.766Z",
+ "updated": "2026-12-12T09:40:33.932Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-11T15:14:41.030Z",
+  "fetchedAt": "2026-12-12T09:40:39.178Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -326,8 +326,7 @@
    "2025-11-13": 1,
    "2025-11-11": 3,
    "2025-11-09": 1,
-   "2025-11-07": 2,
-   "2025-11-06": 1
+   "2025-11-07": 2
   },
   "tags": {
    "binary search": 86,
@@ -841,7 +840,7 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-11T15:14:44.720Z",
+  "fetchedAt": "2026-12-12T09:40:43.152Z",
   "handle": "drowl",
   "rating": 693,
   "max": 824,
@@ -1352,7 +1351,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-11T15:14:44.990Z",
+  "fetchedAt": "2026-12-12T09:40:43.540Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
