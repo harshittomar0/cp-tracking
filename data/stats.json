@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T12:26:29.206Z",
+ "updated": "2026-12-20T21:40:10.465Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-20T12:26:34.282Z",
+  "fetchedAt": "2026-12-20T21:40:15.520Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -321,8 +321,7 @@
    "2025-11-26": 1,
    "2025-11-25": 2,
    "2025-11-22": 2,
-   "2025-11-16": 2,
-   "2025-11-15": 2
+   "2025-11-16": 2
   },
   "tags": {
    "binary search": 86,
@@ -836,11 +835,11 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-20T12:26:38.343Z",
+  "fetchedAt": "2026-12-20T21:40:19.381Z",
   "handle": "drowl",
   "rating": 696,
   "max": 825,
-  "rank": 25860,
+  "rank": 25891,
   "solved": 128,
   "history": [
    [
@@ -1347,7 +1346,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-20T12:26:38.513Z",
+  "fetchedAt": "2026-12-20T21:40:19.567Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
