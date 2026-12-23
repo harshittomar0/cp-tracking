@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T06:07:02.683Z",
+ "updated": "2026-12-23T13:55:02.651Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-23T06:07:07.664Z",
+  "fetchedAt": "2026-12-23T13:55:07.750Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
   "rank": "pupil",
   "maxRank": "expert",
-  "solved": 553,
+  "solved": 554,
   "history": [
    [
     "2024-11-30",
@@ -223,6 +223,7 @@
    ]
   ],
   "daily": {
+   "2026-12-23": 1,
    "2026-12-03": 3,
    "2026-11-10": 1,
    "2026-11-07": 1,
@@ -323,11 +324,11 @@
    "2025-11-22": 2
   },
   "tags": {
+   "greedy": 261,
+   "implementation": 129,
    "binary search": 86,
-   "greedy": 260,
    "interactive": 20,
    "brute force": 115,
-   "implementation": 128,
    "constructive algorithms": 127,
    "dp": 146,
    "sortings": 71,
@@ -378,6 +379,16 @@
    "2400": 1
   },
   "recent": [
+   {
+    "name": "2304A Tired Knights",
+    "url": "https://codeforces.com/contest/2304/problem/A",
+    "rating": null,
+    "tags": [
+     "greedy",
+     "implementation"
+    ],
+    "date": "2026-12-23"
+   },
    {
     "name": "2280C Reverse and Double",
     "url": "https://codeforces.com/contest/2280/problem/C",
@@ -819,22 +830,12 @@
      "implementation"
     ],
     "date": "2026-10-11"
-   },
-   {
-    "name": "2275C Unrequited Love",
-    "url": "https://codeforces.com/contest/2275/problem/C",
-    "rating": 1000,
-    "tags": [
-     "brute force",
-     "data structures"
-    ],
-    "date": "2026-10-11"
    }
   ]
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-23T06:07:12.877Z",
+  "fetchedAt": "2026-12-23T13:55:11.775Z",
   "handle": "drowl",
   "rating": 696,
   "max": 825,
@@ -1345,13 +1346,13 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-23T06:07:13.113Z",
+  "fetchedAt": "2026-12-23T13:55:11.961Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
   "stars": null,
-  "global": 1910,
-  "country": 1618,
+  "global": 1848,
+  "country": 1558,
   "contests": 18,
   "solved": 99,
   "history": [
