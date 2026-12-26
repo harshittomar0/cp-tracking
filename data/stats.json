@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T13:14:25.679Z",
+ "updated": "2026-12-26T21:55:50.910Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-26T13:14:30.774Z",
+  "fetchedAt": "2026-12-26T21:55:55.965Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -835,11 +835,11 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-26T13:14:34.853Z",
+  "fetchedAt": "2026-12-26T21:56:00.025Z",
   "handle": "drowl",
   "rating": 696,
   "max": 825,
-  "rank": 25782,
+  "rank": 25886,
   "solved": 128,
   "history": [
    [
@@ -1346,7 +1346,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-26T13:14:34.981Z",
+  "fetchedAt": "2026-12-26T21:56:00.208Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
