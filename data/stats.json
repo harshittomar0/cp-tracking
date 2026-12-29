@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T07:15:07.803Z",
+ "updated": "2026-12-29T20:01:28.634Z",
  "timezone": "Asia/Kolkata",
  "cf": {
   "ok": true,
-  "fetchedAt": "2026-12-29T07:15:15.168Z",
+  "fetchedAt": "2026-12-29T20:01:33.851Z",
   "handle": "Squittal",
   "rating": 1342,
   "maxRating": 1603,
@@ -359,7 +359,7 @@
    "matrices": 1
   },
   "ratings": {
-   "800": 79,
+   "800": 80,
    "900": 16,
    "1000": 20,
    "1100": 22,
@@ -381,7 +381,7 @@
    {
     "name": "2304A Tired Knights",
     "url": "https://codeforces.com/contest/2304/problem/A",
-    "rating": null,
+    "rating": 800,
     "tags": [
      "greedy",
      "implementation"
@@ -834,7 +834,7 @@
  },
  "ac": {
   "ok": true,
-  "fetchedAt": "2026-12-29T07:15:19.216Z",
+  "fetchedAt": "2026-12-29T20:01:37.649Z",
   "handle": "drowl",
   "rating": 696,
   "max": 825,
@@ -1345,7 +1345,7 @@
  },
  "cc": {
   "ok": true,
-  "fetchedAt": "2026-12-29T07:15:19.353Z",
+  "fetchedAt": "2026-12-29T20:01:37.898Z",
   "handle": "doctorowl",
   "rating": 1903,
   "max": 2007,
